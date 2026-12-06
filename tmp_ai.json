@@ -1,11 +1,11 @@
 {
-"disc00": "Disc herniation terms describe shape, and they're often mixed up.",
-"disc01": "A bulge is broad, involving more than a quarter of the disc's circumference. It isn't a herniation.",
-"disc02": "A herniation is focal, involving less than a quarter of the circumference.",
-"disc03": "In a protrusion, the base on the disc is wider than the herniated part, in every plane.",
-"disc04": "In an extrusion, the herniated part is wider than its base in at least one plane, or it migrates above or below the disc space.",
-"disc05": "A sequestration is an extrusion that has lost all connection with the parent disc. A free fragment.",
-"disc06": "On sagittal M-R-I, an extrusion often looks like toothpaste squeezed out of a tube.",
-"disc07": "Also describe the location: central, sub-articular, foraminal, or extra-foraminal, and which nerve root is compressed.",
-"disc08": "So: base wider is a protrusion. Dome wider is an extrusion. Free fragment is a sequestration."
+"hj00": "Two classic cervical spine fractures: Hangman's and Jefferson.",
+"hj01": "A Jefferson fracture is a burst fracture of C-1, the atlas, from axial loading, like diving into shallow water.",
+"hj02": "The skull is driven down, and the ring of C-1 breaks in several places, usually in front and behind.",
+"hj03": "On the open mouth view, the lateral masses of C-1 spread outward past C-2.",
+"hj04": "If the combined overhang is more than about seven millimetres, the transverse ligament is likely torn, and it's unstable.",
+"hj05": "A Hangman's fracture is a fracture through both pars of C-2, the axis, from hyperextension, like the chin hitting a dashboard.",
+"hj06": "C-2 can slip forward on C-3. That's a traumatic spon-dih-loh-lis-THEE-sis of the axis.",
+"hj07": "The canal widens at that level, so cord injury is often less severe than you'd expect.",
+"hj08": "Both are best assessed on C-T. Jefferson is C-1 from axial load. Hangman's is C-2 from hyperextension."
 }
