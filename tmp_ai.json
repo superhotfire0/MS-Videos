@@ -1,0 +1,10 @@
+{
+"spin00": "How does an MRI actually make an image? It starts with the hydrogen protons in your body's water and fat.",
+"spin01": "Each proton spins like a tiny magnet. In the scanner's strong magnetic field, slightly more line up with the field, creating a net magnetization.",
+"spin02": "They also wobble, or pree-SESS, around the field at a specific frequency, called the LAR-mor frequency.",
+"spin03": "A radiofrequency pulse at that frequency tips the magnetization into the transverse plane, and makes the protons spin in phase.",
+"spin04": "When the pulse stops, two things happen. First, T-1 recovery: magnetization regrows along the main field as protons release energy to their surroundings.",
+"spin05": "Second, T-2 decay: the protons drift out of phase with each other, so the transverse signal fades.",
+"spin06": "T-2 decay is much faster than T-1 recovery. Fat recovers quickly, so it's bright on T-1. Water stays in phase longer, so it's bright on T-2.",
+"spin07": "The receiver coil picks up that fading signal, and when we choose to listen creates the contrast."
+}
