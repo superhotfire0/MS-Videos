@@ -1,0 +1,11 @@
+{
+"mri00": "Why is fluid bright on T-2 and dark on T-1? It comes down to two timings: T-R and T-E.",
+"mri01": "After a radiofrequency pulse, protons recover their magnetization along the main field. That's T-1 recovery. Fat recovers fast, water slowly.",
+"mri02": "At the same time, their signal in the transverse plane fades as they dephase. That's T-2 decay. Fat decays faster, water holds on longer.",
+"mri03": "T-R, the repetition time, is how long we wait before the next pulse. A short T-R catches the difference in T-1 recovery.",
+"mri04": "T-E, the echo time, is when we read the signal. A long T-E lets tissues separate by T-2 decay.",
+"mri05": "So T-1 weighting uses a short T-R and a short T-E. Fat is bright, and fluid is dark.",
+"mri06": "T-2 weighting uses a long T-R and a long T-E. Fluid is bright, because water keeps its signal the longest.",
+"mri07": "A long T-R with a short T-E gives proton density weighting. A short T-R with a long T-E gives too little signal to be useful.",
+"mri08": "Remember: T-1 is short and short. T-2 is long and long."
+}
