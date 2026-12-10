@@ -1,10 +1,1 @@
-{
-"vcy00": "A cyst next to the vagina on MRI. Where it sits tells you exactly what it is. Here are the ones you need to know.",
-"vcy01": "Your landmark is the pubic symphysis. Draw a line along its lower edge. Cysts above it are vaginal. Cysts below it are vulvar.",
-"vcy02": "Bartholin cysts sit below the line, at the vaginal opening, posterolateral at four or eight o'clock.",
-"vcy03": "Skeen's gland cysts are also below the line, but anterior, right beside the urethral opening.",
-"vcy04": "Gartner duct cysts sit above the line, in the anterolateral vaginal wall. They're remnants of the mesonephric duct.",
-"vcy05": "Mullerian cysts are the most common vaginal cyst. They can sit anywhere along the vagina, and can look just like a Gartner cyst.",
-"vcy06": "Epidermal inclusion cysts sit low in the posterior wall, at an old tear or episiotomy scar.",
-"vcy07": "And don't miss the mimic. A urethral diverticulum wraps around the urethra, and connects to it."
-}
+{"otor00": "Sudden, severe pelvic pain, with nausea and vomiting. This ovary needs a scan, fast. Ovarian torsion.", "otor01": "The ovary twists on its vascular pedicle. Veins and lymphatics block first, so the ovary swells. Arterial flow goes last.", "otor02": "Start with the normal side. A normal ovary is small, with follicles scattered through it, and flow on Doppler.", "otor03": "A torsed ovary is enlarged, often over four centimetres, with a swollen, echogenic centre and follicles pushed to the edge.", "otor04": "There's often a lead point, like a cyst or a dermoid, and some free fluid.", "otor05": "The most specific sign is the whirlpool sign: the twisted pedicle, spiralling like a snail shell, with vessels winding around it.", "otor06": "And here's the trap. Doppler flow can still be present, because the ovary has a dual blood supply. Flow does not exclude torsion.", "otor07": "So remember: a big ovary, peripheral follicles, and the whirlpool sign. If you suspect it, call gynaecology."}
